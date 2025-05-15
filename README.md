@@ -21,7 +21,7 @@ Second, run run.py with any of the scripts (or just individual commands) in `pap
 Third, run ngram_extraction.py, passing these same commands just ensures it saves to the same SAVE_FOLDER
   
     Example:
-    python ngram_embed.py
+    python ngram_extraction.py
       --output_name scale
       --base_model_name gpt2
       --n_samples 312
