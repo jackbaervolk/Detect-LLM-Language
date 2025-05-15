@@ -28,7 +28,7 @@ Third, run ngram_extraction.py, passing these same commands just ensures it save
       --dataset squad
     
 Forth, run ngram_embed, with the same commands while also specifying
-
+**Note: Word2Vec was loading with 'GoogleNews-vectors-negative300.bin' which is not provided in this directory**
     Example:
     python ngram_embed.py
       --output_name scale
