@@ -29,6 +29,7 @@ Third, run ngram_extraction.py, passing these same commands just ensures it save
     
 Forth, run ngram_embed, with the same commands while also specifying
 
+    Example:
     python ngram_embed.py
       --output_name scale
       --base_model_name gpt2
